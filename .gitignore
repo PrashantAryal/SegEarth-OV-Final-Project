@@ -1,0 +1,16 @@
+work_dirs
+work_logs
+show_dir
+data
+results
+FINAL_PROJECT.md
+final_project.md
+*.pyc
+*.pt
+*.ckpt
+*.pth
+*.safetensors
+*.xlsx
+*.png
+.vscode
+__pycache__

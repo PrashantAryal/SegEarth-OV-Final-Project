@@ -1,0 +1,7 @@
+unknown,background,cloud
+urban land,built-up area
+agricultural land,cropland,farm
+rangeland,grassland
+forest land,forest
+water,river,lake
+barren land,bare soil,rock,sand
